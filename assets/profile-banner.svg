@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Subroto Roy — Creative Developer</title>
+  <desc id="desc">An animated midnight-black cyber aesthetic banner with muted crimson and antique gold accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08090c"/>
+      <stop offset=".55" stop-color="#111016"/>
+      <stop offset="1" stop-color="#1b0a0d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#772d35"/>
+      <stop offset=".5" stop-color="#d08c68"/>
+      <stop offset="1" stop-color="#772d35"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#9b3e46" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#9b3e46" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#c18b79" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect x="0" y="0" width="1200" height="340" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <circle cx="1015" cy="174" r="255" fill="url(#halo)"/>
+    <path d="M0 278H1200" stroke="#b36b68" stroke-opacity=".22"/>
+    <path d="M0 20H1200" stroke="#b36b68" stroke-opacity=".12"/>
+    <g fill="none" stroke="#b36b68" stroke-opacity=".25">
+      <circle cx="1015" cy="172" r="126" stroke-dasharray="2 9"/>
+      <circle cx="1015" cy="172" r="98"/>
+      <circle cx="1015" cy="172" r="68" stroke-dasharray="4 8"/>
+      <path d="M1015 36V308M879 172H1151"/>
+      <path d="M918 75L1112 269M1112 75L918 269" stroke-opacity=".12"/>
+    </g>
+    <g transform="translate(1015 172)" fill="none" stroke="url(#accent)" stroke-width="2" filter="url(#glow)">
+      <circle r="83" stroke-dasharray="100 420">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M-45 0H45M0 -45V45" stroke-opacity=".7"/>
+      <path d="M-25 -25L25 25M25 -25L-25 25" stroke-opacity=".4"/>
+      <circle r="8" fill="#d08c68" stroke="none">
+        <animate attributeName="r" values="6;10;6" dur="3.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".55;1;.55" dur="3.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <g fill="#d08c68" opacity=".75">
+      <circle cx="890" cy="86" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+      <circle cx="1120" cy="255" r="2"><animate attributeName="opacity" values="1;.25;1" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="1085" cy="56" r="1.5"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+    </g>
+    <g font-family="Courier New,monospace" fill="#c99b87">
+      <text x="74" y="76" font-size="12" letter-spacing="4" opacity=".78">DIGITAL WORKSPACE  /  PROFILE 001</text>
+      <path d="M74 95H630" stroke="url(#accent)" stroke-width="2"/>
+      <text x="74" y="176" font-family="Georgia,serif" font-size="66" letter-spacing="1.5" fill="#f2e8e2">SUBROTO ROY</text>
+      <text x="77" y="215" font-size="17" letter-spacing="5" fill="#d08c68">CREATIVE DEVELOPER</text>
+      <text x="77" y="256" font-size="12" letter-spacing="2.2" fill="#a9a0a0">DESIGN  /  CODE  /  BUILD  /  IMPROVE</text>
+      <text x="74" y="316" font-size="10" letter-spacing="2" opacity=".58">EST. IN CURIOSITY</text>
+      <text x="1125" y="316" font-size="10" letter-spacing="2" text-anchor="end" opacity=".58">SYSTEM ONLINE  •  BD</text>
+    </g>
+    <rect x="0" y="-3" width="1200" height="3" fill="#e4a17f" opacity=".8">
+      <animate attributeName="y" values="-3;343;-3" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M74 292H1126" stroke="#d08c68" stroke-opacity=".2"/>
+  </g>
+</svg>
